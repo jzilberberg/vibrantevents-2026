@@ -1,7 +1,7 @@
 <?php
 
 /** WP 2FA plugin data encryption key. For more information please visit melapress.com */
-if ($_SERVER['HTTP_HOST'] == 'jzilberberg@jedz3.sg-host.com') {
+if ($_SERVER['HTTP_HOST'] == 'jedz3.sg-host.com') {
     define('WP2FA_ENCRYPT_KEY', 'h3r3jN7bY5fK3q4rIuZ5Q==');
 } else if (
     $_SERVER['HTTP_HOST'] == 'www.vibrantevents.net' ||
