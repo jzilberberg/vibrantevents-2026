@@ -1,0 +1,6 @@
+/* MAIN */
+.acf-field-flexible-content:not([data-acfe-flexible-placeholder="1"],[data-acfe-legacy])>.acf-input>.acf-flexible-content>.values>.layout>.acf-fc-layout-actions-wrap,
+.acf-flexible-content .layout .acf-fc-layout-handle {
+    color: #fff !important;
+    background-color: #00aaff !important;
+}

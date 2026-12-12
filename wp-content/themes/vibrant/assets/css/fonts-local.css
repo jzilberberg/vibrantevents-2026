@@ -1,0 +1,232 @@
+/* playfair-display-regular - latin */
+@font-face {
+    font-family: 'Playfair Display';
+    font-style: normal;
+    font-weight: 400;
+    src: url('PlayfairDisplay/playfair-display-v18-latin-regular.eot'); /* IE9 Compat Modes */
+    src: local('Playfair Display Regular'), local('PlayfairDisplay-Regular'),
+    url('PlayfairDisplay/playfair-display-v18-latin-regular.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+    url('PlayfairDisplay/playfair-display-v18-latin-regular.woff2') format('woff2'), /* Super Modern Browsers */
+    url('PlayfairDisplay/playfair-display-v18-latin-regular.woff') format('woff'), /* Modern Browsers */
+    url('PlayfairDisplay/playfair-display-v18-latin-regular.ttf') format('truetype'), /* Safari, Android, iOS */
+    url('PlayfairDisplay/playfair-display-v18-latin-regular.svg#PlayfairDisplay') format('svg'); /* Legacy iOS */
+    font-display: swap;
+}
+
+/* open-sans-regular - latin */
+@font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 400;
+    src: url('OpenSans/open-sans-v17-latin-regular.eot'); /* IE9 Compat Modes */
+    src: local('Open Sans Regular'), local('OpenSans-Regular'),
+    url('OpenSans/open-sans-v17-latin-regular.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+    url('OpenSans/open-sans-v17-latin-regular.woff2') format('woff2'), /* Super Modern Browsers */
+    url('OpenSans/open-sans-v17-latin-regular.woff') format('woff'), /* Modern Browsers */
+    url('OpenSans/open-sans-v17-latin-regular.ttf') format('truetype'), /* Safari, Android, iOS */
+    url('OpenSans/open-sans-v17-latin-regular.svg#OpenSans') format('svg'); /* Legacy iOS */
+    font-display: swap;
+}
+
+/* cardo-regular - latin */
+@font-face {
+    font-family: 'Cardo';
+    font-style: normal;
+    font-weight: 400;
+    src: url('Cardo/cardo-v11-latin-regular.eot'); /* IE9 Compat Modes */
+    src: local('Cardo'), local('Cardo-Regular'),
+    url('Cardo/cardo-v11-latin-regular.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+    url('Cardo/cardo-v11-latin-regular.woff2') format('woff2'), /* Super Modern Browsers */
+    url('Cardo/cardo-v11-latin-regular.woff') format('woff'), /* Modern Browsers */
+    url('Cardo/cardo-v11-latin-regular.ttf') format('truetype'), /* Safari, Android, iOS */
+    url('Cardo/cardo-v11-latin-regular.svg#Cardo') format('svg'); /* Legacy iOS */
+    font-display: swap;
+}
+/* cardo-700 - latin */
+@font-face {
+    font-family: 'Cardo';
+    font-style: normal;
+    font-weight: 700;
+    src: url('Cardo/cardo-v11-latin-700.eot'); /* IE9 Compat Modes */
+    src: local('Cardo Bold'), local('Cardo-Bold'),
+    url('Cardo/cardo-v11-latin-700.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+    url('Cardo/cardo-v11-latin-700.woff2') format('woff2'), /* Super Modern Browsers */
+    url('Cardo/cardo-v11-latin-700.woff') format('woff'), /* Modern Browsers */
+    url('Cardo/cardo-v11-latin-700.ttf') format('truetype'), /* Safari, Android, iOS */
+    url('Cardo/cardo-v11-latin-700.svg#Cardo') format('svg'); /* Legacy iOS */
+    font-display: swap;
+}
+
+/* roboto-300 - latin */
+@font-face {
+    font-family: 'Roboto';
+    font-style: normal;
+    font-weight: 300;
+    src: url('Roboto/roboto-v20-latin-300.eot'); /* IE9 Compat Modes */
+    src: local('Roboto Light'), local('Roboto-Light'),
+    url('Roboto/roboto-v20-latin-300.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+    url('Roboto/roboto-v20-latin-300.woff2') format('woff2'), /* Super Modern Browsers */
+    url('Roboto/roboto-v20-latin-300.woff') format('woff'), /* Modern Browsers */
+    url('Roboto/roboto-v20-latin-300.ttf') format('truetype'), /* Safari, Android, iOS */
+    url('Roboto/roboto-v20-latin-300.svg#Roboto') format('svg'); /* Legacy iOS */
+    font-display: swap;
+}
+/* roboto-regular - latin */
+@font-face {
+    font-family: 'Roboto';
+    font-style: normal;
+    font-weight: 400;
+    src: url('Roboto/roboto-v20-latin-regular.eot'); /* IE9 Compat Modes */
+    src: local('Roboto'), local('Roboto-Regular'),
+    url('Roboto/roboto-v20-latin-regular.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+    url('Roboto/roboto-v20-latin-regular.woff2') format('woff2'), /* Super Modern Browsers */
+    url('Roboto/roboto-v20-latin-regular.woff') format('woff'), /* Modern Browsers */
+    url('Roboto/roboto-v20-latin-regular.ttf') format('truetype'), /* Safari, Android, iOS */
+    url('Roboto/roboto-v20-latin-regular.svg#Roboto') format('svg'); /* Legacy iOS */
+    font-display: swap;
+}
+/* roboto-500 - latin */
+@font-face {
+    font-family: 'Roboto';
+    font-style: normal;
+    font-weight: 500;
+    src: url('Roboto/roboto-v20-latin-500.eot'); /* IE9 Compat Modes */
+    src: local('Roboto Medium'), local('Roboto-Medium'),
+    url('Roboto/roboto-v20-latin-500.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+    url('Roboto/roboto-v20-latin-500.woff2') format('woff2'), /* Super Modern Browsers */
+    url('Roboto/roboto-v20-latin-500.woff') format('woff'), /* Modern Browsers */
+    url('Roboto/roboto-v20-latin-500.ttf') format('truetype'), /* Safari, Android, iOS */
+    url('Roboto/roboto-v20-latin-500.svg#Roboto') format('svg'); /* Legacy iOS */
+    font-display: swap;
+}
+/* roboto-700 - latin */
+@font-face {
+    font-family: 'Roboto';
+    font-style: normal;
+    font-weight: 700;
+    src: url('Roboto/roboto-v20-latin-700.eot'); /* IE9 Compat Modes */
+    src: local('Roboto Bold'), local('Roboto-Bold'),
+    url('Roboto/roboto-v20-latin-700.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+    url('Roboto/roboto-v20-latin-700.woff2') format('woff2'), /* Super Modern Browsers */
+    url('Roboto/roboto-v20-latin-700.woff') format('woff'), /* Modern Browsers */
+    url('Roboto/roboto-v20-latin-700.ttf') format('truetype'), /* Safari, Android, iOS */
+    url('Roboto/roboto-v20-latin-700.svg#Roboto') format('svg'); /* Legacy iOS */
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Autumn Chant', 'AutumnChant';
+    src: url('AutumnChant/AutumnChant.otf');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Velour';
+    src: url('Velour/Velour-Bold.eot');
+    src: local('Velour Bold'), local('Velour-Bold'),
+    url('Velour/Velour-Bold.eot?#iefix') format('embedded-opentype'),
+    url('Velour/Velour-Bold.woff2') format('woff2'),
+    url('Velour/Velour-Bold.woff') format('woff'),
+    url('Velour/Velour-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Velour';
+    src: url('Velour/Velour-medium.eot');
+    src: local('Velour medium'), local('Velour-medium'),
+    url('Velour/Velour-medium.eot?#iefix') format('embedded-opentype'),
+    url('Velour/Velour-medium.woff2') format('woff2'),
+    url('Velour/Velour-medium.woff') format('woff'),
+    url('Velour/Velour-medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Velour';
+    src: url('Velour/Velour-Light.eot');
+    src: local('Velour Light'), local('Velour-Light'),
+    url('Velour/Velour-Light.eot?#iefix') format('embedded-opentype'),
+    url('Velour/Velour-Light.woff2') format('woff2'),
+    url('Velour/Velour-Light.woff') format('woff'),
+    url('Velour/Velour-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Velour';
+    src: url('Velour/Velour-Thin.eot');
+    src: local('Velour Thin'), local('Velour-Thin'),
+    url('Velour/Velour-Thin.eot?#iefix') format('embedded-opentype'),
+    url('Velour/Velour-Thin.woff2') format('woff2'),
+    url('Velour/Velour-Thin.woff') format('woff'),
+    url('Velour/Velour-Thin.ttf') format('truetype');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Velour';
+    src: url('Velour/Velour-SemiBold.eot');
+    src: local('Velour Semi Bold'), local('Velour-SemiBold'),
+    url('Velour/Velour-SemiBold.eot?#iefix') format('embedded-opentype'),
+    url('Velour/Velour-SemiBold.woff2') format('woff2'),
+    url('Velour/Velour-SemiBold.woff') format('woff'),
+    url('Velour/Velour-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Velour';
+    src: url('Velour/Velour-Regular.eot');
+    src: local('Velour Regular'), local('Velour-Regular'),
+    url('Velour/Velour-Regular.eot?#iefix') format('embedded-opentype'),
+    url('Velour/Velour-Regular.woff2') format('woff2'),
+    url('Velour/Velour-Regular.woff') format('woff'),
+    url('Velour/Velour-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gazpacho';
+    src: url('Gazpacho/Gazpacho Regular.ttf');
+    src: local('Gazpacho Regular'), local('Gazpacho Regular'),
+    url('Gazpacho/Gazpacho Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Interstate';
+    src: url('Interstate/Interstate-regular.ttf');
+    src: local('Interstate-regular'), local('Interstate-regular'),
+    url('Interstate/Interstate-regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Interstate Light';
+    src: url('Interstate/Interstate-light.ttf');
+    src: local('Interstate-light'), local('Interstate-light'),
+    url('Interstate/Interstate-light.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+

@@ -1,0 +1,101 @@
+/* BLOG INDEX PAGE */
+.blog h2 {
+    text-transform: none;
+    line-height: 46px;
+}
+.blog #page-top-heading .subheading h3 {
+    color: var(--kelp-lt);
+}
+
+/* BLOG INDEX PAGE TESTIMONIAL */
+.blog #testimonial {
+    text-align: center;
+    width: 55%;
+    margin: 0 auto;
+    padding-top: 120px;
+    padding-bottom: 60px;
+}
+.blog #testimonial h2 {
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+.blog #testimonial #descr {
+    margin-bottom: 20px;
+}
+.blog #testimonial #name {
+    color: var(--earth);
+}
+.blog #testimonial #location {
+    color: var(--kelp-dk);
+}
+
+/* BLOG SINGLE PAGE */
+#blog-container {
+    display: flex;
+    gap: 2rem;
+    padding-top: 60px;
+}
+#blog-container h3 {
+    margin-bottom: 10px;
+}
+#blog-left {
+    width: 70%;
+}
+#blog-right {
+    width: 30%;
+}
+#blog-content {
+    padding: 0 0 60px 0;
+    margin-top: 30px;
+}
+#blog-content p {
+    line-height: 30px;
+    padding-bottom: 0;
+}
+#blog-title {
+    margin-top: 30px;
+}
+/*#blog-featured-image {*/
+/*    background-size: cover;*/
+/*    background-repeat: no-repeat;*/
+/*    width: 100%;*/
+/*    height: 500px;*/
+/*}*/
+#blog-featured-image img {
+    width: 100%;
+    height: auto;
+}
+
+/* BLOG SINGLE PAGE GALLERY */
+.blog_gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: space-around;
+}
+.blog_gallery_img {
+    width: calc(33% - 1rem);
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* BLOG BOTTOM NAV */
+#blog-nav {
+    padding-bottom: 60px;
+}
+
+@media only screen and (max-width: 991px) {
+    /* BLOG INDEX PAGE TESTIMONIAL */
+    .blog #testimonial {
+        width: 100%;
+    }
+}
+@media only screen and (max-width: 768px) {
+    /* BLOG SINGLE PAGE */
+    .blog_gallery_img {
+        width: calc(50% - .5rem);
+    }
+}
