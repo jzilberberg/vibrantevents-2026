@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="8ac4eb11-52e3-4ab3-9d81-3fc555a17a6f" name="Vibrant Dev - 2026" url="http://ftp.jedz3.sg-host.com">
+        <fileTransfer rootFolder="/jedz3.sg-host.com/public_html" host="ftp.jedz3.sg-host.com" port="21">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>

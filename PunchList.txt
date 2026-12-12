@@ -1,0 +1,11 @@
+- Make homepage slider fade in.
+- Update screenshot.png with new screenshot of the site. This is the image that shows up in the WordPress admin when you are looking at your themes. It should be 1200x900px and named "screenshot.png".
+- Update header.
+- Update footer.
+- Add alt text to all images.
+- Clean up media library - remove unused images and videos, and optimize all images and videos.
+- Update button partial colors and ACF select options.
+- Format 404 page.
+- Replace all instances of 'entry-content-wrapper'.
+
+- Add all meta tags.

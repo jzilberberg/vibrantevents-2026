@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SshConfigs">
+    <configs>
+      <sshConfig authType="PASSWORD" connectionConfig="{&quot;serverAliveInterval&quot;:300}" id="759e2c16-4f21-4132-9c9e-f5afd5dcc2eb" customName="Vibrant Dev - 2026" nameFormat="CUSTOM" useOpenSSHConfig="true">
+        <option name="customName" value="Vibrant Dev - 2026" />
+      </sshConfig>
+    </configs>
+  </component>
+</project>
